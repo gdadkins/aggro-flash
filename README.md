@@ -3,13 +3,13 @@
 A small addon for World of Warcraft: Forever. The edge of your screen flashes on the side of a mob that is about to
 attack you: left, right, top for one ahead of you, bottom for one behind you. It is free, and it is in beta.
 
-![An ogre stands to the left of the player, and the left edge of the screen glows red](pictures/left.png)
+![An ogre stands to the left of the player, and the left edge of the screen glows red](pictures/ogre.png)
 
 The ogre is to your left, so the left edge lights up. Red means it is dangerous.
 
 Yellow for a bear of about your level, and the bottom edge for something behind you:
 
-<img src="pictures/yellow.png" height="200" alt="A bear to the left of the player, and the left edge glows yellow"> <img src="pictures/behind.png" height="200" alt="The bottom edge glows red, above the action bars">
+<img src="pictures/bear.png" height="200" alt="A bear to the left of the player, and the left edge glows yellow"> <img src="pictures/behind.png" height="200" alt="The bottom edge glows red, above the action bars">
 
 ## Make it yours
 
