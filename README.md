@@ -3,13 +3,15 @@
 A small addon for World of Warcraft: Forever. The edge of your screen flashes on the side of a mob that is about to
 attack you: left, right, top for one ahead of you, bottom for one behind you.
 
-![The left edge glows red: a dangerous mob is on that side](pictures/left.png)
+![An ogre stands to the left of the player, and the left edge of the screen glows red](pictures/left.png)
+
+The ogre is to your left, so the left edge lights up. Red means it is dangerous.
 
 It is free, and it is in beta.
 
-| A mob of your level, on your left | Something behind you |
-| --- | --- |
-| ![The left edge glows yellow](pictures/yellow.png) | ![The bottom edge glows red, above the action bars](pictures/behind.png) |
+Yellow for a bear of about your level, and the bottom edge for something behind you:
+
+<img src="pictures/yellow.png" height="200" alt="A bear to the left of the player, and the left edge glows yellow"> <img src="pictures/behind.png" height="200" alt="The bottom edge glows red, above the action bars">
 
 ## Make it yours
 
@@ -23,11 +25,12 @@ Fifteen looks, ten ready-made styles, your own colors and sounds, and an arena t
 
 ## Install
 
-- **By hand:** put the `AggroFlash` folder of this repository into `World of Warcraft/_forever_/Interface/AddOns/`, so that
-  `AddOns/AggroFlash/AggroFlash.toc` exists. Then restart the game completely: `/reload` does not load a new addon
-  folder.
-- Turn on enemy nameplates in the game's options. The addon finds mobs through them.
-- Click the eye on the minimap, or type `/af`, to choose how it looks and when it flashes. `/af test` shows the four edges.
+1. On this page, click **Code**, then **Download ZIP**, and unpack it.
+2. Move the `AggroFlash` folder inside it, and only that one, into `World of Warcraft/_forever_/Interface/AddOns/`. The file
+   `AddOns/AggroFlash/AggroFlash.toc` must exist.
+3. Restart the game completely: `/reload` does not load a new addon.
+4. Turn on enemy nameplates in the game's options. The addon finds mobs through them.
+5. Type `/af test` to see the four edges. The eye on the minimap, or `/af`, opens the window with every option.
 
 [What it shows, every option and every command](AggroFlash/README.md) · [What changed](AggroFlash/CHANGELOG.md)
 
