@@ -1,0 +1,5 @@
+# Shell scripts keep LF line endings: bash cannot run a script with CRLF.
+*.sh text eol=lf
+# Textures are binary: never change their line endings.
+*.tga binary
+*.ogg binary

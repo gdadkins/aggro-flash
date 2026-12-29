@@ -1,0 +1,25 @@
+name: Bug report
+description: Something in Aggro Flash went wrong, or looked wrong.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you were doing, what you expected, and what Aggro Flash did instead.
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Status
+      description: Type `/af status` in game and add a picture of what it prints, or type it here. Cut out other players' names.
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The number `/af help` shows.
+    validations:
+      required: false

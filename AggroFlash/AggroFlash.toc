@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: Aggro Flash
+## Notes: The edge of your screen flashes on the side of a mob that is about to attack you.
+## Author: gdadkins
+## Version: 0.1.16
+## SavedVariables: AggroFlashDB
+## IconTexture: Interface\AddOns\AggroFlash\Media\icon.tga
+## AddonCompartmentFunc: AggroFlash_OnAddonCompartmentClick
+## Category: Combat
+
+AggroFlash.lua
+Memory.lua
+Flash.lua
+Voices.lua
+Sound.lua
+Kit.lua
+Eye.lua
+Arena.lua
+Window.lua
