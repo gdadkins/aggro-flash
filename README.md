@@ -1,7 +1,7 @@
 # Aggro Flash
 
 A small addon for World of Warcraft: Forever. The edge of your screen flashes on the side of a mob that is about to
-attack you: left, right, top for one ahead of you, bottom for one behind you. It is free, and it is in beta.
+attack you: left, right, top for one ahead of you, bottom for one behind you. It is free.
 
 ![An ogre stands to the left of the player, and the left edge of the screen glows red](pictures/ogre.png)
 
