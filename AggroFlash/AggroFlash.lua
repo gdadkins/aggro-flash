@@ -1,6 +1,5 @@
 -- Aggro Flash: the edge of the screen flashes on the side of a mob that is
--- about to attack you. Split out of Graveward 0.5.159 (Danger.lua), where it was
--- measured in play; docs/forever-api-findings.md has the numbers. This file decides
+-- about to attack you. This file decides
 -- when a mob flashes; Memory.lua is for the mobs you cannot see, Flash.lua what a
 -- flash looks like, Sound.lua what it sounds like, Kit.lua, Arena.lua and Window.lua
 -- the options, Eye.lua the minimap button.
@@ -14,7 +13,7 @@
 -- known range, your spells, the follow distance): "within N yards" or not.
 
 local addonName, ns = ...
-ns.VERSION = "0.1.16"
+ns.VERSION = "0.1.17"
 local TAG = "|cffffd100[Aggro Flash]|r "
 
 ns.DEFAULTS = {

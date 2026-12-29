@@ -1,5 +1,4 @@
 -- The options window: the arena and the looks at the left, six pages at the right.
--- Sizes, colors and states: docs/aggro-flash-design.md.
 
 local _, ns = ...
 local Window, UI = {}, ns.UI

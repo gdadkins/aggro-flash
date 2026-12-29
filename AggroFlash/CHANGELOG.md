@@ -1,5 +1,9 @@
 # Aggro Flash changelog
 
+## 0.1.17 (December 29, 2026)
+
+- It flashes exactly as before. The readme says what happens in dungeons and raids, and the addon says where its page is.
+
 ## 0.1.16 (December 29, 2026)
 
 - The top edge, for a mob ahead of you, is as easy to see as the other edges: it lights about half the width of the screen, up from a fifth, and reaches in as far

@@ -1,5 +1,5 @@
 -- What a flash looks like: the looks, rhythms and colors, and the code that draws
--- them on the screen edges. Sound.lua has the sounds. docs/aggro-flash-design.md.
+-- them on the screen edges. Sound.lua has the sounds.
 --
 -- A stage is a rectangle with a left, right, top and bottom edge: the screen, or
 -- the arena in the options window. An edge effect follows an anchor (a mob's
@@ -56,7 +56,7 @@ Flash.RHYTHMS = {
 	{ "hold", "Hold", "Stays lit for a second, so you cannot miss it.", { 0, .4, .08, 1, .95, 1, 1.25, 0 } },
 }
 -- grey, green, yellow, orange, red.
--- Strong ones only: a pale color disappears on snow or wheat, whatever the level (tests/aggroflash_visibility.py).
+-- Strong ones only: a pale color disappears on snow or wheat, whatever the level.
 Flash.PALETTES = {
 	{ "classic", "Classic", "The game's level colors.", { "9e9e9e", "40d940", "ffd900", "ff801a", "ff140a" } },
 	{ "clear", "Color-blind", "Told apart by brightness and hue also when red and green look alike.", { "8c8c8c", "1f6bff", "00c2ff", "ffc800", "ff1fb4" } },
@@ -172,8 +172,7 @@ local BOTTOM_GATES = { { 0.56, 0.2 }, { 0.48, 0.24 }, { 0.4, 0.28 }, { 0.32, 0.3
 local BARS = 110
 local ART_DEPTH = 1.35   -- a picture reaches farther in than the glow for the same size
 -- Behind every picture lies the glow, and the picture is a paler shade of the same color. A picture alone changes
--- the screen a quarter to half as much as the glow does, which is too soft
--- (tests/aggroflash_visibility.py measures it).
+-- the screen a quarter to half as much as the glow does, which is too soft.
 local BACK, PALE = 1, 0.35
 Flash.PALE, Flash.BARS = PALE, BARS
 

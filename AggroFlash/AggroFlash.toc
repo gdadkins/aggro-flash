@@ -2,7 +2,9 @@
 ## Title: Aggro Flash
 ## Notes: The edge of your screen flashes on the side of a mob that is about to attack you.
 ## Author: gdadkins
-## Version: 0.1.16
+## Version: 0.1.17
+## X-License: MIT
+## X-Website: https://github.com/gdadkins/aggro-flash
 ## SavedVariables: AggroFlashDB
 ## IconTexture: Interface\AddOns\AggroFlash\Media\icon.tga
 ## AddonCompartmentFunc: AggroFlash_OnAddonCompartmentClick

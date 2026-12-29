@@ -1,7 +1,8 @@
 # Aggro Flash
 
 For World of Warcraft: Forever. When you get close enough for a hostile mob to attack you, the edge of your screen
-flashes on the side the mob is on: left, right, or top when it is ahead of you.
+flashes on the side the mob is on: left, right, top when it is ahead of you, or
+bottom when it is behind you.
 
 ## What it shows
 
@@ -11,6 +12,8 @@ flashes on the side the mob is on: left, right, or top when it is ahead of you.
 - One pulse when a mob attacks that had not flashed, or joins your fight, and an orange one when a mob walks up while you fight and stand still.
 - The bottom edge when a mob is behind you: one you saw before and now back into, one between you and the camera, or one
   you never saw that starts a fight.
+- In dungeons and raids it flashes only for mobs that attack you, because your group walks up to everything there. Under
+  When you can have it flash there as it does outside, or not at all.
 - A sound when a mob you have not targeted attacks you: a chime for easy mobs, a clear warning for mobs of your level, an aggressive one for dangerous mobs.
 
 You choose how the flash looks. Nothing you change there affects when a mob flashes.
@@ -51,26 +54,26 @@ distances are estimates, and some mobs will still surprise you.
 
 ## Options
 
-Everything is in the window. These also work from chat, with `/aggroflash` or `/af`:
+Everything is in the window. These also work from chat, with `/af` or `/aggroflash`:
 
 | Command | What it does |
 | --- | --- |
 | `/af` | Opens the window |
-| `/aggroflash on`, `off` | Turns the flash on or off |
-| `/aggroflash test` | Shows the four edges |
-| `/aggroflash grey`, `green`, `yellow`, `orange`, `red` | The lowest color that flashes (green at first) |
-| `/aggroflash every`, `group`, `attacks` | How much it flashes (every mob at first) |
-| `/aggroflash fight` | Mobs that join your fight |
-| `/aggroflash behind` | Mobs you cannot see |
-| `/aggroflash calm` | Fewer flashes for easy mobs: grey, green and yellow mobs stay silent while you ride, are in a group or have them targeted |
-| `/aggroflash dungeons` | Flash in dungeons and raids (on at first) |
-| `/aggroflash inside` | In dungeons and raids flash only when a mob attacks you (on at first), or as you chose for the open world |
-| `/aggroflash minimap` | The eye on the minimap |
-| `/aggroflash AF1:...` | Uses a look code |
-| `/aggroflash status` | How many attacks it warned of, and why it missed the last ones |
-| `/aggroflash clear` | Starts those counts again |
+| `/af on`, `off` | Turns the flash on or off |
+| `/af test` | Shows the four edges, the bottom one with its sound |
+| `/af grey`, `green`, `yellow`, `orange`, `red` | The lowest color that flashes (green at first) |
+| `/af every`, `group`, `attacks` | How much it flashes (every mob at first) |
+| `/af fight` | Mobs that join your fight |
+| `/af behind` | Mobs you cannot see |
+| `/af calm` | Fewer flashes for easy mobs: grey, green and yellow mobs stay silent while you ride, are in a group or have them targeted |
+| `/af dungeons` | Flash in dungeons and raids (on at first) |
+| `/af inside` | In dungeons and raids flash only when a mob attacks you (on at first), or as you chose for the open world |
+| `/af minimap` | The eye on the minimap |
+| `/af AF1:...` | Uses a look code |
+| `/af status` | How many attacks it warned of, and why it missed the last ones |
+| `/af clear` | Starts those counts again |
 
-## With Graveward
+## Something wrong?
 
-Graveward has the same flash. While Graveward's is on, Aggro Flash stays quiet, so a mob does not flash twice. Turn
-Graveward's off in `/gw options` to use this one.
+Tell me at https://github.com/gdadkins/aggro-flash/issues or in a comment on the addon's CurseForge page. Say what you saw, and
+add a picture of what `/af status` prints.

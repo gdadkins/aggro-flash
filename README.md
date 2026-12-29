@@ -3,7 +3,23 @@
 A small addon for World of Warcraft: Forever. The edge of your screen flashes on the side of a mob that is about to
 attack you: left, right, top for one ahead of you, bottom for one behind you.
 
+![The left edge glows red: a dangerous mob is on that side](pictures/left.png)
+
 It is free, and it is in beta.
+
+| A mob of your level, on your left | Something behind you |
+| --- | --- |
+| ![The left edge glows yellow](pictures/yellow.png) | ![The bottom edge glows red, above the action bars](pictures/behind.png) |
+
+## Make it yours
+
+Fifteen looks, ten ready-made styles, your own colors and sounds, and an arena to try them in. This is Claws:
+
+![Yellow claws reach in from the left edge](pictures/claws.png)
+
+| Styles | When it flashes |
+| --- | --- |
+| ![The window's Styles page, with the arena and the fifteen looks](pictures/styles.png) | ![The window's When page](pictures/when.png) |
 
 ## Install
 

@@ -3,7 +3,7 @@
 -- green mobs, a clear one for yellow, a fierce one for orange, red and elites,
 -- the mobs that can kill you. Every sound is the game's own recording, played by its number:
 -- nothing is copied into the addon. Lengths and loudness were measured from the
--- client's files; scripts/build-aggroflash-voices.py reads them.
+-- client's files.
 
 local _, ns = ...
 local Flash = ns.Flash

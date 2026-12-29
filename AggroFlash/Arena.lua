@@ -5,7 +5,7 @@
 -- empty. The creatures are placed so that they stay inside.
 -- The disc in its corner is the same place from above: you in the middle, looking
 -- up. There the creature can also stand behind you, where the scene cannot show it.
--- The view (the ground, the rings) is drawn by scripts/build-aggroflash-media.py
+-- The view (the ground, the rings) is drawn by a script
 -- with the same numbers: change them in both.
 
 local _, ns = ...

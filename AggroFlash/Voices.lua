@@ -1,4 +1,4 @@
--- Written by scripts/build-aggroflash-voices.py from the client's own tables: { sound file, its creature models }.
+-- Written by a script from the client's own tables: { sound file, its creature models }.
 local _, ns = ...
 ns.VOICES = {}
 for _, v in ipairs({
