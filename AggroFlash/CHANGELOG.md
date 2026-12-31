@@ -1,5 +1,9 @@
 # Aggro Flash changelog
 
+## 0.1.18 (December 30, 2026)
+
+- Killing a mob with one hit no longer lights the bottom edge red, with its sound, as if something had attacked you from behind.
+
 ## 0.1.17 (December 29, 2026)
 
 - It flashes exactly as before. The readme says what happens in dungeons and raids, and the addon says where its page is.

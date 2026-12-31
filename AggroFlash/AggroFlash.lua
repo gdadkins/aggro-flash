@@ -13,7 +13,7 @@
 -- known range, your spells, the follow distance): "within N yards" or not.
 
 local addonName, ns = ...
-ns.VERSION = "0.1.17"
+ns.VERSION = "0.1.18"
 local TAG = "|cffffd100[Aggro Flash]|r "
 
 ns.DEFAULTS = {
@@ -439,7 +439,11 @@ local function lookAt(m, isNew, unit, plate, now, you)
 	if back and not m.back then bump("backPlates") end
 	m.back = back
 	if back then plate = "bottom" end
-	local onYou = hasYou(unit) and not yes(UnitIsDead, unit)
+	local onYou = hasYou(unit)
+	if onYou and yes(UnitIsDead, unit) then
+		-- Killed before a check saw it alive on you: it began this fight, nothing behind you did (the owner's crab, Dec 30).
+		onYou, state.sawAt = false, now
+	end
 	if onYou then
 		ns.Memory.Forget(m)
 		if not m.onYou then
